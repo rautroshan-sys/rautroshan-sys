@@ -1,51 +1,36 @@
-<h1 align="center">Hi, I'm Roshan 👋</h1>
-<h3 align="center">AI/ML Engineer in training — RAG pipelines, LLM agents, and shipping real projects</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/roshan-raut-b335993b7"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/rautroshan-sys/rautroshan-sys/blob/main/resume.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
-</p>
+# Roshan Raut
 
-```js
-const roshan = {
-  role: "AI/ML Engineer (in training)",
-  university: "BE-CSE (AI & ML), APSIT — Mumbai University",
-  currentFocus: "LLM application engineering, RAG pipelines, DSA",
-  targetGoal: "SIH 2026 — FloatChat (conversational AI over ARGO ocean data)",
-  funFact: "Started coding February 2026 — actively building and deploying AI tools",
-};
-```
+**AI/ML & Backend Engineer** — Building RAG pipelines, LLM routing gateways, and production APIs
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Resume](https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readdotcv&logoColor=white)](YOUR_RESUME_URL)
+
+</div>
 
 ---
 
-## 📌 Featured Work
+### Selected Systems
 
-**[Extractly](https://github.com/rautroshan-sys/PythonBTA/tree/main/Project)** — Full RAG pipeline: Flask backend, PostgreSQL/pgvector for vector search, Gemini embeddings + generation, pypdf/pymupdf with OCR fallback for document parsing, deployed on Render. Built as my CS50x final project.
-
-**[FinHabits](https://github.com/rautroshan-sys/finhabits.test)** — AI-powered personal finance app with a 3-layer inference pipeline (Regex → Groq Llama 3 → Gemini fallback) for auto-categorizing Indian bank SMS transactions without manual entry. Built for Google Solution Challenge 2026, currently paused.
-
-**[CrisisSync (Concept)](https://github.com/rautroshan-sys/crisisSync.multipage)** — Designed and prototyped the UI/UX for an AI hotel emergency-response platform: guest SOS flow, command-center dashboard, floor-level incident map. Architected a Gemini-powered triage engine and modified-Dijkstra evacuation routing on paper as the basis for future backend work. Early-stage; backend not yet implemented.
-
-**[MyTaskTracker](https://github.com/rautroshan-sys/mytasktracker)** — Full-stack task tracker with a GitHub-style contribution heatmap. Node.js/Express backend, SQLite, deployed live on Railway.
-
-**[LLM & RAG Learning Repo](https://github.com/rautroshan-sys/PythonBTA)** — Self-directed study repo building toward a working RAG pipeline, covering embeddings and LLM API integration basics.
-
-*Currently learning: AI frameworks and agentic AI workflows — Pydantic AI, LangChain, LangGraph, LlamaIndex.*
+- **[Extractly](https://github.com/rautroshan-sys/Extractly)** — End-to-end document QA pipeline featuring a Flask backend, PostgreSQL (`pgvector`) semantic search, Gemini embeddings and generation, and `pypdf`/`pymupdf` parsing with OCR fallback, deployed on Render.
+- **[polymodel-ops](https://github.com/rautroshan-sys/polymodel-ops)** *(In Progress)* — Multi-model LLM routing gateway with confidence-calibrated intent classification, out-of-scope detection, and cost/latency-aware fallback across small and frontier models.
 
 ---
 
-## 📄 Resume
+### Core Stack
 
-<a href="https://github.com/rautroshan-sys/rautroshan-sys/blob/main/resume.pdf" target="_blank">📄 View my resume </a>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python, Java, C, JavaScript, SQL |
+| **Backend & APIs** | FastAPI, Flask, Spring Boot, Node.js, Express |
+| **Data & Vector Search** | PostgreSQL, `pgvector`, MongoDB, SQLite |
+| **AI & Orchestration** | PydanticAI, LangGraph, LangChain, LlamaIndex, Gemini API, Groq |
+| **Infra & Tooling** | Docker, GitHub Actions, Pytest, Ruff, Linux |
 
 ---
 
-## ⚔️ Tech Arsenal
+### Background & Open Source
 
-| Category | Stack |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) |
-| **Backend & Web** | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
-| **Data & Core CS** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) |
-| **AI / ML** | ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-4B0082?style=for-the-badge) |
-| **Tools & Testing** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white) |
+- **B.E. in Computer Science & Engineering (AI & ML)** — A. P. Shah Institute of Technology, University of Mumbai (2025–2029)
+- **Open Source:** Contributing to CNCF / Kubeflow documentation and tooling
