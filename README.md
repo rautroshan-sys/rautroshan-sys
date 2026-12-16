@@ -4,7 +4,7 @@
 
 **AI/ML & Backend Engineer** — Building RAG pipelines, LLM routing gateways, and production APIs
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshan-raut-b335993b7/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/roshan-raut-b335993b7)
 [![Resume](https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/rautroshan-sys/rautroshan-sys/blob/main/resume.pdf)
 
 </div>
